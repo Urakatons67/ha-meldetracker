@@ -45,3 +45,7 @@ Home Assistant 2024.8 oder neuer. Das App-Icon erscheint ab Home Assistant 2026.
 
 ## Lizenz
 MIT
+
+## Aussehen
+
+Ist in Home Assistant ein Standard-Theme festgelegt (Aktion `frontend.set_theme`), übernimmt die Seite dessen Farben, Kacheln und Hintergrund, passend zu hell oder dunkel. Sonst gilt das Theme aus dem Benutzerprofil.
